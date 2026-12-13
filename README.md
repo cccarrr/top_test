@@ -23,14 +23,14 @@ Personal playground for learning **HTML/CSS/JavaScript**, coming from **The Odin
 
 | # | File | Topic / Concept | Status | Source Link |
 |---|---|---|---|---|
-| 03 | [`hello_world.txt`](hello_world.txt) | Git Basics / Adding, commiting, checking status/log using git commands | Done | [Git Basics](https://www.theodinproject.com/lessons/foundations-git-basics)
-| 02 | [`top-test_html-foundations_tags.html`](top-test_html-foundations_tags.html) | What is HTML? / Elements and Tags | Done | [HTML & CSS for Absolute Beginners: What is HTML?](https://www.youtube.com/watch?v=X4sClFRMJ00Done) |
+| 03 | [`tt_git-basics_hello-world.txt`](tt_git-basics_hello-world.txt) | Git Basics / Adding, commiting, checking status/log using git commands | Done | [Git Basics](https://www.theodinproject.com/lessons/foundations-git-basics)
+| 02 | [`tt_hf01_tags.html`](tt_hf01_tags.html) | What is HTML? / Elements and Tags | Done | [HTML & CSS for Absolute Beginners: What is HTML?](https://www.youtube.com/watch?v=X4sClFRMJ00Done) |
 
 ---
 
 ## File Notes
 
-### [`top-test_html-foundations_tags.html`](top-test_html-foundations_tags.html)
+### [`tt_hf01_tags.html`](tt_hf01_tags.html)
 - You have to tell the browser what text is and do that by using HTML elements
 - Example of HTML elements is a paragraph element (`<p>`)
 - To make something an element you have to have an opening and closing tag (opening tag: `<p>` and closing tag: `</p>`)
@@ -39,8 +39,15 @@ Personal playground for learning **HTML/CSS/JavaScript**, coming from **The Odin
 - `<p>` is a predefined element
 - It's very important to use the correct elements as it helps the browser to understand what it should be doing and build more accessible websites
 
+### [`tt_hf02_work-text-01.html`](tt_hf02_work-text-01.html)
+- If we want the browser to be put content on two different paragraphs then we have to specify that using `<p>` elements
+- Heading Elements: Hierarchical elements that go from most (`<h1>`) to least (`<h6>`) important
+- There's meaning behind headings and google/browsers priortize them
+- There's no such thing as `<h7>`, `<p1>`, `<p2>` etc.
+
 ---
 
-## Language Glossary & Concepts
-
-- **Shadowing:** 
+## The Odin Project File Code
+- **top:** The Odin Project
+- **fc:** Foundations Course
+    - **hf:** HTML Foundations
